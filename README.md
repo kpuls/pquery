@@ -36,6 +36,7 @@ Admittedly, Microsoft languages have rarely been known for encouraging open-sour
 - [`PowerQueryFunctional`](https://github.com/Hugoberry/PowerQueryFunctional) - `DataConnectors` port of the above library
 - [`atom-language-m`](https://github.com/jaykilleen/atom-language-m) - Atom support for M
 - [`LibPQ`](https://github.com/sio/LibPQ) - a collection of reusable modules for Power Query M Language
+- [M-Functions](https://github.com/Softwaretrain/M-Functions) - Power Query functions for Persian (Jalali) dates, Iranian national codes, number to words and table reconciliation.
 
 For more Power Query related repos check out some of the following users (sorted alphabetically, feel free to add!):
 - [@acaprojects](https://github.com/acaprojects?tab=repositories)
